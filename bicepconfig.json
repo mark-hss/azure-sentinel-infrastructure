@@ -1,0 +1,14 @@
+{
+  "analyzers": {
+    "core": {
+      "enabled": true,
+      "rules": {
+        "no-unused-params": "warning",
+        "no-unused-vars": "warning",
+        "no-hardcoded-env-urls": "error",
+        "secure-secrets-in-params": "error",
+        "use-recent-api-versions": "warning"
+      }
+    }
+  }
+}
